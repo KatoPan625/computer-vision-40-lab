@@ -1,0 +1,25 @@
+# Local Python environments and generated caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+node_modules/
+
+# Local backups and internal audit evidence
+luu_tru/
+audit_evidence/
+completion_evidence/
+
+# Credentials and editor files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+.DS_Store
+Thumbs.db
+~$*

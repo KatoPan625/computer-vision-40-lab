@@ -1,0 +1,22 @@
+radius,method,median_ms
+1,External convolve2d (AI reference),0.5176000122446567
+1,Separable 1D,0.8373000018764287
+1,Integral,0.5138000124134123
+2,External convolve2d (AI reference),0.8759000047575682
+2,Separable 1D,0.9095999994315207
+2,Integral,0.47470000572502613
+4,External convolve2d (AI reference),1.7660000012256205
+4,Separable 1D,0.8924999856390059
+4,Integral,0.4597999795805663
+8,External convolve2d (AI reference),3.7930000107735395
+8,Separable 1D,1.3726000033784658
+8,Integral,0.44380000326782465
+16,External convolve2d (AI reference),12.562299991259351
+16,Separable 1D,1.5362999984063208
+16,Integral,0.4554000042844564
+32,External convolve2d (AI reference),55.08920000283979
+32,Separable 1D,1.796299999114126
+32,Integral,0.4579999949783087
+64,External convolve2d (AI reference),221.63129999535158
+64,Separable 1D,1.7428000282961875
+64,Integral,0.4538999928627163

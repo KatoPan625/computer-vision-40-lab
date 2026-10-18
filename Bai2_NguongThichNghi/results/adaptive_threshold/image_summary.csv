@@ -1,0 +1,21 @@
+image,method,black_pixel_fraction
+sample1_sudoku_shadow,Manual T=128,0.7512080062644435
+sample1_sudoku_shadow,Otsu T=97,0.41018417718698474
+sample1_sudoku_shadow,Bradley r=32 t=.15,0.15785888449613883
+sample1_sudoku_shadow,Sauvola r=32 k=.34,0.1111015616544752
+sample2_building_edges,Manual T=128,0.4677284946236559
+sample2_building_edges,Otsu T=140,0.4864573732718894
+sample2_building_edges,Bradley r=32 t=.15,0.3056278801843318
+sample2_building_edges,Sauvola r=32 k=.34,0.2688191244239631
+sample3_messi_contrast,Manual T=128,0.8577335979852307
+sample3_messi_contrast,Otsu T=86,0.5414745806121142
+sample3_messi_contrast,Bradley r=32 t=.15,0.36428586673496394
+sample3_messi_contrast,Sauvola r=32 k=.34,0.3000437529346481
+sample4_smarties_circles,Manual T=128,0.13400168675354354
+sample4_smarties_circles,Otsu T=176,0.1967584405691433
+sample4_smarties_circles,Bradley r=32 t=.15,0.18825665859564164
+sample4_smarties_circles,Sauvola r=32 k=.34,0.1829243409418614
+sample5_blox_shapes,Manual T=128,0.21160888671875
+sample5_blox_shapes,Otsu T=161,0.3197021484375
+sample5_blox_shapes,Bradley r=32 t=.15,0.2476959228515625
+sample5_blox_shapes,Sauvola r=32 k=.34,0.2201690673828125

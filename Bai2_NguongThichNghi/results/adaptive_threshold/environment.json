@@ -1,0 +1,21 @@
+{
+  "python": "3.13.15",
+  "numpy": "2.5.4",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "image_shape": [
+    144,
+    192
+  ],
+  "source": "data/sample1_sudoku_shadow.png resized to 192x144",
+  "warmup": 1,
+  "repeats": 3,
+  "includes_integral_construction": true,
+  "part_a_connected": true,
+  "part_a_self_written_verified": false,
+  "part_a_config": {
+    "module_file": "src/convolve2d_numpy.py",
+    "function": "convolve2d",
+    "kwargs": {},
+    "provenance": "AI-written reference, as declared in source file"
+  }
+}

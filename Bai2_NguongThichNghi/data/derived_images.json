@@ -1,0 +1,30 @@
+{
+  "derived_sudoku_thick_digit.png": {
+    "source": "sample1_sudoku_shadow.png",
+    "crop_xyxy": [
+      210,
+      85,
+      255,
+      125
+    ],
+    "resize_wh": [
+      270,
+      240
+    ],
+    "resampling": "nearest",
+    "dark_dilation_minfilter": 9
+  },
+  "derived_smarties_flat_noise.png": {
+    "source": "sample4_smarties_circles.png",
+    "exposure_multiplier": 0.72,
+    "noise": "Gaussian",
+    "noise_std": 18,
+    "seed": 2026,
+    "background_roi_xyxy": [
+      12,
+      12,
+      180,
+      110
+    ]
+  }
+}

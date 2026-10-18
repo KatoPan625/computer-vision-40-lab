@@ -1,0 +1,88 @@
+{
+  "seed": 20261018,
+  "shape": [
+    192,
+    256
+  ],
+  "noise_std": 6,
+  "supersampling": 4,
+  "sigmas": [
+    0.7,
+    1.0,
+    1.4,
+    2.0,
+    3.0,
+    4.0,
+    6.0,
+    8.0
+  ],
+  "evaluation_margin_px": 40,
+  "gt_matching_tolerance_px": 1,
+  "practical_delta_localization_px": 0.25,
+  "practical_delta_recall": 0.02,
+  "minimum_recall_precision": 0.95,
+  "accepted_all_scenes_sigmas": [
+    1.0,
+    1.4,
+    2.0,
+    3.0,
+    4.0
+  ],
+  "canny": {
+    "implementation": "NumPy; local copy of C3 AI-written NMS4/hysteresis logic",
+    "derivatives": "own convolve2d Sobel, float64, reflect padding",
+    "low": 20,
+    "high": 50,
+    "L2gradient": true
+  },
+  "padding": "reflect before smoothing; evaluate only interior",
+  "gaussian": "sampled exp(-x*x/(2*sigma*sigma)), normalized, truncate ceil(4*sigma)",
+  "boxes": "three integral-image means; adjacent odd widths minimize variance mismatch",
+  "provenance": "synthetic analytic steps/12px stripe; AI-assisted; user has not edited",
+  "scenes": [
+    {
+      "name": "isolated_step",
+      "lines_yxrho": [
+        [
+          0.0,
+          1.0,
+          127.35
+        ]
+      ],
+      "gt_sample_count": 112
+    },
+    {
+      "name": "slanted_step",
+      "lines_yxrho": [
+        [
+          0.42261826174069944,
+          0.9063077870366499,
+          155.77834067535417
+        ]
+      ],
+      "gt_sample_count": 112
+    },
+    {
+      "name": "narrow_stripe",
+      "lines_yxrho": [
+        [
+          0.0,
+          1.0,
+          121.35
+        ],
+        [
+          0.0,
+          1.0,
+          133.35
+        ]
+      ],
+      "gt_sample_count": 224
+    }
+  ],
+  "python": "3.13.15",
+  "numpy": "2.5.4",
+  "sources": [
+    "Computer_Vision 40.pdf, section 3.4 pages 7-8",
+    "Group B3 hough.py canny_edges: AI-written NMS/hysteresis logic copied locally; fixed thresholds here"
+  ]
+}

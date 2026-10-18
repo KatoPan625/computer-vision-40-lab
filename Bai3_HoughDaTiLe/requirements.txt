@@ -1,0 +1,10 @@
+# Hough runtime, notebook, tests and formatting checks.
+# Exact tested Windows/Python 3.13 dependency snapshot: requirements-lock.txt
+numpy
+matplotlib
+Pillow
+IPython
+jupyterlab
+ipykernel
+pytest
+ruff

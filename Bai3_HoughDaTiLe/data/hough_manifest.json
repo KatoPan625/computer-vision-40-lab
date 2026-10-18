@@ -1,0 +1,282 @@
+{
+  "coordinate_origin": "top_left",
+  "theta": "normal_angle_degrees_in_metadata_radians_in_arrays",
+  "synthetic": [
+    {
+      "image_id": "hough_near_0005",
+      "image_file": "hough_near_0005.png",
+      "edge_file": "hough_near_0005.npz",
+      "height": 384,
+      "width": 512,
+      "seed": null,
+      "background_u8": 20,
+      "line_u8": 240,
+      "line_width_px": 1,
+      "intensity_noise_sigma": 0,
+      "spurious_edge_count": 0,
+      "edge_source": "synthetic_rasterized_segments_and_seeded_outliers",
+      "gradient_source": "ideal_line_normals_with_random_outlier_directions",
+      "lines": [
+        {
+          "line_id": "line_1",
+          "rho_px": 141.67016404467176,
+          "theta_deg": 0.5,
+          "length_px": 320,
+          "center_xy": [
+            140,
+            192
+          ],
+          "endpoints_xy": [
+            [
+              141.39624567973982,
+              32.006092309732594
+            ],
+            [
+              138.60375432026018,
+              351.9939076902674
+            ]
+          ]
+        }
+      ],
+      "edge_count": 320,
+      "image_sha256": "6b13dc8517b949174b906ebf2b38094028b3b3556bb3513d6aa4b68262f67d86"
+    },
+    {
+      "image_id": "hough_near_1795",
+      "image_file": "hough_near_1795.png",
+      "edge_file": "hough_near_1795.npz",
+      "height": 384,
+      "width": 512,
+      "seed": null,
+      "background_u8": 20,
+      "line_u8": 240,
+      "line_width_px": 1,
+      "intensity_noise_sigma": 0,
+      "spurious_edge_count": 0,
+      "edge_source": "synthetic_rasterized_segments_and_seeded_outliers",
+      "gradient_source": "ideal_line_normals_with_random_outlier_directions",
+      "lines": [
+        {
+          "line_id": "line_1",
+          "rho_px": -348.31117825677217,
+          "theta_deg": 179.5,
+          "length_px": 320,
+          "center_xy": [
+            350,
+            192
+          ],
+          "endpoints_xy": [
+            [
+              351.3962456797398,
+              351.9939076902674
+            ],
+            [
+              348.6037543202602,
+              32.006092309732594
+            ]
+          ]
+        }
+      ],
+      "edge_count": 320,
+      "image_sha256": "5d6bc59de981053fb695f6ca584ee9db3c575a5ecdb58a7b139aeeb9f6bc61b3"
+    },
+    {
+      "image_id": "hough_long_short",
+      "image_file": "hough_long_short.png",
+      "edge_file": "hough_long_short.npz",
+      "height": 384,
+      "width": 512,
+      "seed": null,
+      "background_u8": 20,
+      "line_u8": 240,
+      "line_width_px": 1,
+      "intensity_noise_sigma": 0,
+      "spurious_edge_count": 0,
+      "edge_source": "synthetic_rasterized_segments_and_seeded_outliers",
+      "gradient_source": "ideal_line_normals_with_random_outlier_directions",
+      "lines": [
+        {
+          "line_id": "line_1",
+          "rho_px": 231.8523295500475,
+          "theta_deg": 35,
+          "length_px": 300,
+          "center_xy": [
+            150,
+            190
+          ],
+          "endpoints_xy": [
+            [
+              236.0364654526569,
+              67.12719335665123
+            ],
+            [
+              63.96353454734309,
+              312.8728066433488
+            ]
+          ]
+        },
+        {
+          "line_id": "line_2",
+          "rho_px": -42.83879525167663,
+          "theta_deg": 110,
+          "length_px": 35,
+          "center_xy": [
+            400,
+            100
+          ],
+          "endpoints_xy": [
+            [
+              416.4446208637534,
+              105.9853525081992
+            ],
+            [
+              383.5553791362466,
+              94.0146474918008
+            ]
+          ]
+        }
+      ],
+      "edge_count": 280,
+      "image_sha256": "4531cc0e3e4c0424a102143b5b7138232d91a7a7f560e248aa40af68ea76d084"
+    },
+    {
+      "image_id": "hough_long_short_noisy",
+      "image_file": "hough_long_short_noisy.png",
+      "edge_file": "hough_long_short_noisy.npz",
+      "height": 384,
+      "width": 512,
+      "seed": 40,
+      "background_u8": 20,
+      "line_u8": 240,
+      "line_width_px": 1,
+      "intensity_noise_sigma": 15,
+      "spurious_edge_count": 120,
+      "edge_source": "synthetic_rasterized_segments_and_seeded_outliers",
+      "gradient_source": "ideal_line_normals_with_random_outlier_directions",
+      "lines": [
+        {
+          "line_id": "line_1",
+          "rho_px": 231.8523295500475,
+          "theta_deg": 35,
+          "length_px": 300,
+          "center_xy": [
+            150,
+            190
+          ],
+          "endpoints_xy": [
+            [
+              236.0364654526569,
+              67.12719335665123
+            ],
+            [
+              63.96353454734309,
+              312.8728066433488
+            ]
+          ]
+        },
+        {
+          "line_id": "line_2",
+          "rho_px": -42.83879525167663,
+          "theta_deg": 110,
+          "length_px": 35,
+          "center_xy": [
+            400,
+            100
+          ],
+          "endpoints_xy": [
+            [
+              416.4446208637534,
+              105.9853525081992
+            ],
+            [
+              383.5553791362466,
+              94.0146474918008
+            ]
+          ]
+        }
+      ],
+      "edge_count": 400,
+      "image_sha256": "dd46ce77cf738f8e258c8a105eea436e4cf59516cac0c951c46c91b2d2694ac9"
+    },
+    {
+      "image_id": "hough_mixed_oblique",
+      "image_file": "hough_mixed_oblique.png",
+      "edge_file": "hough_mixed_oblique.npz",
+      "height": 384,
+      "width": 512,
+      "seed": null,
+      "background_u8": 20,
+      "line_u8": 240,
+      "line_width_px": 1,
+      "intensity_noise_sigma": 0,
+      "spurious_edge_count": 0,
+      "edge_source": "synthetic_rasterized_segments_and_seeded_outliers",
+      "gradient_source": "ideal_line_normals_with_random_outlier_directions",
+      "lines": [
+        {
+          "line_id": "line_1",
+          "rho_px": 252.02836072096108,
+          "theta_deg": 35.37,
+          "length_px": 320,
+          "center_xy": [
+            160,
+            210
+          ],
+          "endpoints_xy": [
+            [
+              252.61668688636342,
+              79.53104081739093
+            ],
+            [
+              67.38331311363658,
+              340.46895918260907
+            ]
+          ]
+        },
+        {
+          "line_id": "line_2",
+          "rho_px": -60.22723858753426,
+          "theta_deg": 110.63,
+          "length_px": 30,
+          "center_xy": [
+            410,
+            90
+          ],
+          "endpoints_xy": [
+            [
+              424.038127753671,
+              95.28497579669123
+            ],
+            [
+              395.961872246329,
+              84.71502420330877
+            ]
+          ]
+        }
+      ],
+      "edge_count": 292,
+      "image_sha256": "1555ea8f4a2305cf4ba1b28e683f807b36691d91c43b104321021be65b44ca49"
+    }
+  ],
+  "real": {
+    "image_id": "hough_real",
+    "image_file": "hough_real.png",
+    "width": 558,
+    "height": 563,
+    "source_file": "data/originals/sudoku.png",
+    "source_url": "https://raw.githubusercontent.com/opencv/opencv/4.x/samples/data/sudoku.png",
+    "source_sha256": "3cd9ab173f7178c0a16bba9f867062b58b5d60918d5aeb8ced85cba0b24c353a",
+    "preparation": "Pillow convert L, no resize or crop",
+    "edge_source": "AI_written_NumPy_Canny_sigma1_percentile85_low0.4",
+    "gradient_source": "NumPy_Sobel_modulo_pi",
+    "ground_truth": null,
+    "status": "ready",
+    "edge_file": "hough_real.npz",
+    "preprocessing": {
+      "sigma": 1.0,
+      "low_ratio": 0.4,
+      "high_percentile": 85
+    },
+    "edge_count": 16479
+  }
+}

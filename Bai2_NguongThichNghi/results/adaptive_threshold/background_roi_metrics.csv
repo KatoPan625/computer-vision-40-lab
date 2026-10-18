@@ -1,0 +1,3 @@
+method,roi_xyxy,background_pixels,black_pixels,background_false_positive_fraction
+Bradley,"(12, 12, 180, 110)",16464,1055,0.06407920310981535
+Sauvola,"(12, 12, 180, 110)",16464,19,0.0011540330417881437

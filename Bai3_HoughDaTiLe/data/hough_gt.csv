@@ -1,0 +1,9 @@
+image_id,line_id,rho_px,theta_deg,length_px
+hough_near_0005,line_1,141.67016404467176,0.5,320
+hough_near_1795,line_1,-348.31117825677217,179.5,320
+hough_long_short,line_1,231.8523295500475,35,300
+hough_long_short,line_2,-42.83879525167663,110,35
+hough_long_short_noisy,line_1,231.8523295500475,35,300
+hough_long_short_noisy,line_2,-42.83879525167663,110,35
+hough_mixed_oblique,line_1,252.02836072096108,35.37,320
+hough_mixed_oblique,line_2,-60.22723858753426,110.63,30
